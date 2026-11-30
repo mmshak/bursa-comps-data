@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T02:45:51.766779+00:00",
+  "generated_at": "2026-11-30T03:05:40.875162+00:00",
   "ok": true,
   "errors": [],
   "table1_counts": {
-    "AI/Technology": 56,
-    "Financial Services": 33,
-    "Healthcare": 21
+    "AI/Technology": 52,
+    "Financial Services": 30,
+    "Healthcare": 18
   },
   "table2_counts": {
     "AI/Technology": 8,
@@ -13,8 +13,8 @@
     "Healthcare": 8
   },
   "table1_week52_coverage": {
-    "AI/Technology": 56,
-    "Financial Services": 33,
-    "Healthcare": 21
+    "AI/Technology": 52,
+    "Financial Services": 30,
+    "Healthcare": 18
   }
 }
