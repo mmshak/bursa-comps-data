@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:54:11.253972+00:00",
+  "generated_at": "2026-12-05T03:16:41.693392+00:00",
   "table1": {
     "AI/Technology": [
       {
@@ -186,7 +186,7 @@
         "pe": -2.49,
         "div_yield": null,
         "market_cap": 144600000.0,
-        "week52_high": 0.34,
+        "week52_high": 0.335,
         "week52_low": 0.15
       },
       {
@@ -208,7 +208,7 @@
         "pe": 15.62,
         "div_yield": 12.5,
         "market_cap": 220200000.0,
-        "week52_high": 0.85,
+        "week52_high": 0.78,
         "week52_low": 0.4
       },
       {
@@ -407,7 +407,7 @@
         "div_yield": 2.88,
         "market_cap": 29000000.0,
         "week52_high": 0.455,
-        "week52_low": 0.095
+        "week52_low": 0.08
       },
       {
         "code": "0259",
@@ -650,7 +650,7 @@
         "pe": 9.42,
         "div_yield": 7.65,
         "market_cap": 1200000000.0,
-        "week52_high": 1.25,
+        "week52_high": 1.24,
         "week52_low": 0.8
       },
       {
