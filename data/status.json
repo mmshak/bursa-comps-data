@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:41:27.426111+00:00",
+  "generated_at": "2026-12-13T09:24:21.474249+00:00",
   "ok": true,
   "errors": [],
   "table1_counts": {
@@ -13,8 +13,8 @@
     "Healthcare": 8
   },
   "table1_week52_coverage": {
-    "AI/Technology": 56,
-    "Financial Services": 33,
-    "Healthcare": 21
+    "AI/Technology": 0,
+    "Financial Services": 0,
+    "Healthcare": 0
   }
 }
