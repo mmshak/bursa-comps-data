@@ -1,20 +1,19 @@
 {
-  "generated_at": "2026-12-20T00:23:45.130958+00:00",
-  "ok": true,
-  "errors": [],
+  "generated_at": "2026-12-21T00:52:58.783861+00:00",
+  "ok": false,
+  "errors": [
+    "Table 1 / AI/Technology: Could not find a data table with rows on AI/Technology page",
+    "Table 1 / Financial Services: Could not find a data table with rows on Financial Services page",
+    "Table 1 / Healthcare: Could not find a data table with rows on Healthcare page"
+  ],
   "table1_counts": {
-    "AI/Technology": 56,
-    "Financial Services": 33,
-    "Healthcare": 21
+    "AI/Technology": 0,
+    "Financial Services": 0,
+    "Healthcare": 0
   },
   "table2_counts": {
     "AI/Technology": 8,
     "Financial Services": 10,
     "Healthcare": 8
-  },
-  "table1_week52_coverage": {
-    "AI/Technology": 0,
-    "Financial Services": 0,
-    "Healthcare": 0
   }
 }
