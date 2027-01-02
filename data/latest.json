@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:22:26.841459+00:00",
+  "generated_at": "2027-01-02T02:22:52.247223+00:00",
   "table1": {
     "AI/Technology": [
       {
@@ -228,7 +228,7 @@
         "name": "EFORCE",
         "price": 0.085,
         "pe": 8.14,
-        "div_yield": 5.88,
+        "div_yield": null,
         "market_cap": 51800000.0,
         "week52_high": null,
         "week52_low": null
